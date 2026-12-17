@@ -289,17 +289,17 @@ Android 业务需求优先维护。
 
 由于开发者目前缺少设备样本，模块目前依靠社区动力进行维护，后续请关注 [Sumi](#sumi)，待其发布正式版本后此项目将停止维护。
 
-### [AppErrorsTracking](https://github.com/KitsunePie/AppErrorsTracking)
+### [AppErrorTracker](https://github.com/KitsunePie/AppErrorTracker)
 
-![GitHub Repo stars](https://img.shields.io/github/stars/KitsunePie/AppErrorsTracking)
-![GitHub Issues or Pull Requests](https://img.shields.io/github/issues/KitsunePie/AppErrorsTracking?style=flat-square)
+![GitHub Repo stars](https://img.shields.io/github/stars/KitsunePie/AppErrorTracker)
+![GitHub Issues or Pull Requests](https://img.shields.io/github/issues/KitsunePie/AppErrorTracker?style=flat-square)
 
-![GitHub last commit (branch)](https://img.shields.io/github/last-commit/KitsunePie/AppErrorsTracking/master?style=flat-square)
-![GitHub commit activity (branch)](https://img.shields.io/github/commit-activity/t/KitsunePie/AppErrorsTracking/master?label=commits%20(master)&color=green&style=flat-square)
+![GitHub last commit (branch)](https://img.shields.io/github/last-commit/KitsunePie/AppErrorTracker/master?style=flat-square)
+![GitHub commit activity (branch)](https://img.shields.io/github/commit-activity/t/KitsunePie/AppErrorTracker/master?label=commits%20(master)&color=green&style=flat-square)
 
 ![Basic Status](https://img.shields.io/badge/基本状态-正常维护-blue?style=for-the-badge)
 
-由于架构问题，项目后期会进行整体改名重构，目前仅作定期依赖结构更新和小的功能调整。
+项目在后期会使用新 UI 重写，目前的版本已经基本稳定，后期预计不会有更大的功能变动。
 
 ## 更多项目
 

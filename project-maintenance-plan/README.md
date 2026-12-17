@@ -289,17 +289,17 @@ Since the developer currently lacks device samples, the module is currently main
 
 Since the developer currently lacks device samples, the module is currently maintained by community power. Please follow [Sumi](#sumi) from now on. This project will stop being maintained after it publishes its official release.
 
-### [AppErrorsTracking](https://github.com/KitsunePie/AppErrorsTracking)
+### [AppErrorTracker](https://github.com/KitsunePie/AppErrorTracker)
 
-![GitHub Repo stars](https://img.shields.io/github/stars/KitsunePie/AppErrorsTracking)
-![GitHub Issues or Pull Requests](https://img.shields.io/github/issues/KitsunePie/AppErrorsTracking?style=flat-square)
+![GitHub Repo stars](https://img.shields.io/github/stars/KitsunePie/AppErrorTracker)
+![GitHub Issues or Pull Requests](https://img.shields.io/github/issues/KitsunePie/AppErrorTracker?style=flat-square)
 
-![GitHub last commit (branch)](https://img.shields.io/github/last-commit/KitsunePie/AppErrorsTracking/master?style=flat-square)
-![GitHub commit activity (branch)](https://img.shields.io/github/commit-activity/t/KitsunePie/AppErrorsTracking/master?label=commits%20(master)&color=green&style=flat-square)
+![GitHub last commit (branch)](https://img.shields.io/github/last-commit/KitsunePie/AppErrorTracker/master?style=flat-square)
+![GitHub commit activity (branch)](https://img.shields.io/github/commit-activity/t/KitsunePie/AppErrorTracker/master?label=commits%20(master)&color=green&style=flat-square)
 
 ![Basic Status](https://img.shields.io/badge/Basic%20Status-Normal%20Maintenance-blue?style=for-the-badge)
 
-Due to architectural issues, the project is planned for a complete rename and refactor in the future. For now, only periodic dependency updates and minor feature adjustments are being made.
+The project will be rewritten with a new UI in the future. The current version is already basically stable, and no major functional changes are expected later.
 
 ## More Projects
 
